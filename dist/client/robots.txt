@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ncdiningblu.lovable.app/sitemap.xml
